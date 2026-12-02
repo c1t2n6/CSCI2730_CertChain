@@ -9,3 +9,7 @@ blockchain/typechain-types/
 blockchain/coverage/
 blockchain/coverage.json
 
+# Backend runtime data (student accounts, stored PDFs)
+backend/data/
+backend/deployment.json
+
