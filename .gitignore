@@ -13,3 +13,5 @@ blockchain/coverage.json
 backend/data/
 backend/deployment.json
 
+# Frontend build
+frontend/dist/
