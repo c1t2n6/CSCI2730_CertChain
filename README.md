@@ -3,6 +3,8 @@
 CSCI2730 Introduction to Blockchain, development stream project.
 Team: Beh Jia Xin (1155283623) and Nguyen Le Thanh Nguyen (1155227835).
 
+Traditional academic certificate verification relies on university databases or manual confirmation, making the process time-consuming and difficult for external parties to verify independently. Furthermore, certificates can be forged or altered, creating a need for a secure and reliable verification system that ensures certificate authenticity and detects unauthorised modifications.
+
 CertChain lets universities issue academic certificates that anyone can verify without having to trust the
 university's own database. When a certificate is issued, the SHA-256 hash of the PDF is stored in an Ethereum smart
 contract. To verify a certificate, the verifier's browser hashes the file and compares it with the record on-chain.
