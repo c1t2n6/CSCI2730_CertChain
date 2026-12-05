@@ -143,3 +143,13 @@ on our server.
 - `Nonce too high` in MetaMask after restarting the chain: go to Settings, Advanced, Clear activity tab data.
 - After restarting `npm run chain` everything on the chain is gone, so deploy again and restart the backend. Delete
   `backend/data` too if you want to clear the old records (this also deletes student accounts).
+
+## AI Usage Declaration
+
+AI tools were used as supporting tools during this project.
+
+- **Project ideas and design:** Developed by our team.
+- **Code development:** AI was used to assist with coding, debugging, troubleshooting and understanding technical concepts.
+- **Documentation:** AI was used to rephrase and improve the grammar and clarity of content originally written by our team.
+
+All AI-assisted outputs were reviewed and tested by our team.
